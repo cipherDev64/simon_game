@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 id="level-title">Simon</h1>
+        <h2 id="level-indicator">Press Start</h2>
+
+        <div class="game-board">
+            <div class="row">
+                <div type="button" id="green" class="btn green" role="button" tabindex="0">
+                    <span class="key-hint">Q</span>
+                </div>
+                <div type="button" id="red" class="btn red" role="button" tabindex="0">
+                    <span class="key-hint">W</span>
+                </div>
+            </div>
+            <div class="row">
+                <div type="button" id="yellow" class="btn yellow" role="button" tabindex="0">
+                    <span class="key-hint">A</span>
+                </div>
+                <div type="button" id="blue" class="btn blue" role="button" tabindex="0">
+                    <span class="key-hint">S</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn" role="button" tabindex="0">Start</button>
+            <p class="instructions">Watch the pattern, then repeat it.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
